@@ -1,0 +1,6 @@
+{
+  "name": "HDB Housing Decision Engine for Singles 35",
+  "description": "Comprehensive Singapore HDB housing decision engine, affordability calculator, CPF grant estimator, town clustering, and step-by-step application guide for Singles aged 35+.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
